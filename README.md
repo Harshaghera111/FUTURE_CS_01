@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Future Interns – Cyber Security Internship | Task 1
 
 ## Vulnerability Assessment of OWASP Juice Shop
@@ -136,3 +137,7 @@ The findings provide a foundation for understanding how web application reconnai
 ---
 
 *Submitted as part of the Future Interns Cyber Security Internship Program – Task 1.*
+=======
+# FUTURE_CS_01
+Cyber Security Internship – Task 1: Vulnerability Assessment Report for a Live Website
+>>>>>>> 876d9506d3440d0107e8ca66e53de8393baa78df
